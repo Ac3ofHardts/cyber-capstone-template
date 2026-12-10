@@ -1,8 +1,8 @@
 # Projects
 
-| Group | Project Title | Members | Repo / Link |
-| ----- | ------------- | ------- | ----------- |
-|       |               |         |             |
+| Project Name | Members | Repo / Link |
+| ------------- | ------- | ----------- |
+|               |         |             |
 
 ## Project Summary
 - **Problem:**
