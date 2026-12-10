@@ -10,9 +10,16 @@
 - **Stakeholders:**
 
 ## Phase Links
-| Phase | Plan | Cyber Group Mtgs | Cyber Team Mtgs | CS Team Mtgs | Demo Plan | Demo Writeup | Presentation |
-| ----- | ---- | ---------------- | --------------- | ------------ | --------- | ------------ | ------------ |
-| **Proposal** | [PROPOSAL.md](Proposal/PROPOSAL.md) | [Notes](Proposal/Cyber%20Group%20Meetings.md) | [Notes](Proposal/Cyber%20Team%20Meetings.md) | [Notes](Proposal/CS%20Team%20Meetings.md) | [DEMO.md](Proposal/Demos/DEMO.md) | [Writeup](Proposal/Demos/Demo%20Writeup.md) | [Folder](Proposal/Presentation) |
-| **Sprint 1** | [SPRINT.md](Sprint%201/SPRINT.md) | [Notes](Sprint%201/Cyber%20Group%20Meetings.md) | [Notes](Sprint%201/Cyber%20Team%20Meetings.md) | [Notes](Sprint%201/CS%20Team%20Meetings.md) | [DEMO.md](Sprint%201/Demos/DEMO.md) | [Writeup](Sprint%201/Demos/Demo%20Writeup.md) | [Folder](Sprint%201/Presentation) |
-| **Sprint 2** | [SPRINT.md](Sprint%202/SPRINT.md) | [Notes](Sprint%202/Cyber%20Group%20Meetings.md) | [Notes](Sprint%202/Cyber%20Team%20Meetings.md) | [Notes](Sprint%202/CS%20Team%20Meetings.md) | [DEMO.md](Sprint%202/Demos/DEMO.md) | [Writeup](Sprint%202/Demos/Demo%20Writeup.md) | [Folder](Sprint%202/Presentation) |
-| **Sprint 3** | [SPRINT.md](Sprint%203/SPRINT.md) | [Notes](Sprint%203/Cyber%20Group%20Meetings.md) | [Notes](Sprint%203/Cyber%20Team%20Meetings.md) | [Notes](Sprint%203/CS%20Team%20Meetings.md) | [DEMO.md](Sprint%203/Demos/DEMO.md) | [Writeup](Sprint%203/Demos/Demo%20Writeup.md) | [Folder](Sprint%203/Presentation) |
+| Phase | Plan | Documentation | Presentation | Demos |
+| ----- | ---- | ------------- | ------------ | ----- |
+| **Proposal** | [PROPOSAL.md](Proposal/PROPOSAL.md) | [Docs](Proposal/Documentation/DOCUMENTATION.md) | [Slides](Proposal/Presentation/PRESENTATION.md) | [Demos](Proposal/Demos/DEMO.md) |
+| **Sprint 1** | [SPRINT-1.md](Sprint-1/SPRINT-1.md) | [Docs](Sprint-1/Documentation/DOCUMENTATION.md) | [Slides](Sprint-1/Presentation/PRESENTATION.md) | [Demos](Sprint-1/Demos/DEMO.md) |
+| **Sprint 2** | [SPRINT-2.md](Sprint-2/SPRINT-2.md) | [Docs](Sprint-2/Documentation/DOCUMENTATION.md) | [Slides](Sprint-2/Presentation/PRESENTATION.md) | [Demos](Sprint-2/Demos/DEMO.md) |
+| **Sprint 3** | [SPRINT-3.md](Sprint-3/SPRINT-3.md) | [Docs](Sprint-3/Documentation/DOCUMENTATION.md) | [Slides](Sprint-3/Presentation/PRESENTATION.md) | [Demos](Sprint-3/Demos/DEMO.md) |
+
+## Repository Layout
+Each phase folder (`Proposal/`, `Sprint-1/` … `Sprint-3/`) contains:
+- `PROPOSAL.md` / `SPRINT-N.md` — goals, tasks, retrospective
+- `Documentation/` — meeting notes (Cyber group, Cyber team, each CS project team) and technical docs
+- `Presentation/` — slide deck (`.pptx` + `.pdf` export) and presentation notes
+- `Demos/` — demo plan and one writeup per demo

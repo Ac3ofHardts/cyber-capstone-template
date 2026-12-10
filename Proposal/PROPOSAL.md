@@ -18,3 +18,8 @@
 ## Retrospective
 - **Went well:**
 - **Needs improvement:**
+
+## Contents
+- [Documentation](Documentation/DOCUMENTATION.md)
+- [Presentation](Presentation/PRESENTATION.md)
+- [Demos](Demos/DEMO.md)
