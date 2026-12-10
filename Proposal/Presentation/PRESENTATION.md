@@ -2,9 +2,9 @@
 
 - **Date / Time:**
 - **Presenters:**
-- **Slides:** [Cyber-Team-X-Proposal.pptx](Cyber-Team-X-Proposal.pptx) · [Cyber-Team-X-Proposal.pdf](Cyber-Team-X-Proposal.pdf)
+- **Slides:** <!-- link your files here once uploaded, e.g. [Cyber-Team-3-Proposal.pdf](Cyber-Team-3-Proposal.pdf) -->
 
-> Rename the slide files with your team number. Upload the PDF export alongside the `.pptx` so slides can be viewed directly on GitHub.
+> Upload your slide deck (`.pptx`) **and** a PDF export to this folder, named `Cyber-Team-<number>-<phase>` (e.g. `Cyber-Team-3-Sprint-1.pdf`). The PDF lets slides be viewed directly on GitHub.
 
 ## Outline
 1.
